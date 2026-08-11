@@ -1,0 +1,138 @@
+/* ===== Reset & Base ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 48px 20px;
+  background: linear-gradient(180deg, #f7f5f2 0%, #f1eee9 100%);
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1a1a1a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== Heading ===== */
+h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  font-size: 2.75rem;
+  color: #8b1e1e;
+  letter-spacing: -0.5px;
+  margin: 0 0 32px 0;
+  width: 100%;
+  max-width: 680px;
+}
+
+/* ===== Post Card ===== */
+.post {
+  width: 100%;
+  max-width: 680px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px 28px 20px;
+  margin-bottom: 18px;
+  border: 1px solid #ececec;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 6px 20px rgba(0,0,0,0.05);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.post:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.07), 0 14px 30px rgba(0,0,0,0.08);
+}
+
+/* Username */
+.post .user {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #444;
+  margin: 0 0 10px 0;
+}
+
+/* Content */
+.post .content {
+  font-weight: 500;
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #1a1a1a;
+  margin: 0 0 6px 0;
+}
+
+/* Kill the awkward <br> spacing visually */
+.post br {
+  display: none;
+}
+
+/* ===== Action Links (See in detail / Edit) ===== */
+.post a {
+  display: inline-block;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin: 10px 14px 8px 0;
+  transition: color 0.15s ease;
+}
+
+.post a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* ===== Delete Form / Button ===== */
+.post form {
+  margin-top: 6px;
+  display: inline-block;
+}
+
+.post form button {
+  background: #fff;
+  color: #dc2626;
+  border: 1.5px solid #dc2626;
+  padding: 7px 16px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease;
+}
+
+.post form button:hover {
+  background: #dc2626;
+  color: #fff;
+}
+
+.post form button:active {
+  transform: scale(0.97);
+}
+
+/* ===== Create New Post Link ===== */
+/* This is the <a> that sits directly in <body>, outside .post */
+body > a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #111827;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(17,24,39,0.25);
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+body > a:hover {
+  background: #374151;
+  transform: translateY(-1px);
+}
+
+/* Hide the loose <br><br> before the create-post link */
+body > br {
+  display: none;
+}
